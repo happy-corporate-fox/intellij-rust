@@ -49,7 +49,7 @@ plugins {
     idea
     kotlin("jvm") version "1.9.0"
     id("org.jetbrains.intellij") version "1.16.1"
-    id("org.jetbrains.grammarkit") version "2023.3.0.1"
+    id("org.jetbrains.grammarkit") version "2023.3.0.3"
     id("net.saliman.properties") version "1.6.0"
     id("org.gradle.test-retry") version "1.5.3"
 }
